@@ -20,13 +20,13 @@ It fetches live stock data, calculates performance metrics, and visualizes growt
 - Power BI (optional dashboard for visualization)
 
 ## 📂 Project Structure
-investment-portfolio-analyzer/
-│
-├── portfolio_analyzer.py # Main code
-├── requirements.txt # Dependencies
-├── sample_portfolio.csv # Sample tickers & weights
-├── README.md # Project documentation
+investment-portfolio-analyzer/                                                                                                                                                                                                                                  
+├── portfolio_analyzer.py # Main code                                                                                                                                                                                             
+├── requirements.txt # Dependencies                                                                                                                                                                                        
+├── sample_portfolio.csv # Sample tickers & weights                                                                                                                                                                                                                                                                                                                                      
+├── README.md # Project documentation                                                                                                                                                                                    
 └── charts/ # Saved graphs
+
 
 ## 📊 Sample Output
 **Performance Metrics:**
@@ -42,3 +42,4 @@ investment-portfolio-analyzer/
 ## 👤 Author
 
 Aastik Agrawal
+
