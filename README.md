@@ -34,10 +34,11 @@ investment-portfolio-analyzer/
 - Annual Volatility: ~18.3%
 - Sharpe Ratio: 0.68
 
-![Portfolio Growth](charts/portfolio_growth.png)
+![Portfolio Growth](portfolio_growth.png)
 
 ## 📈 Power BI Dashboard
 (Include a screenshot of Power BI dashboard if created)
 
 ## 👤 Author
+
 Aastik Agrawal
